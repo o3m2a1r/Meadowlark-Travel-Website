@@ -1,3 +1,4 @@
+//Warning: this cross page testing is not working yet
 var Browser = require('zombie'),
 assert = require('chai').assert;
 var browser;
